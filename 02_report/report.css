@@ -1,0 +1,70 @@
+/* Report typesetting for headless Chrome (A4). Palette follows the portfolio:
+   ink #08090b, paper white, accent #ffc900 on dark, #b45309 (deep amber) on white. */
+@page {
+  size: A4;
+  margin: 18mm 17mm 18mm 17mm;
+  @bottom-left { content: "Microsoft: AI and Business Transformation Strategy"; font: 7.5pt Inter, sans-serif; color: #8a8a8a; }
+  @bottom-right { content: counter(page); font: 7.5pt Inter, sans-serif; color: #8a8a8a; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-size: 9.4pt; line-height: 1.5; color: #191919; }
+body { margin: 0; }
+
+/* cover */
+.cover { height: 297mm; background: #08090b; color: #f5f3ef; padding: 46mm 20mm 20mm; display: flex; flex-direction: column; page-break-after: always; }
+.cover .kicker { font: 600 8.5pt "Space Grotesk", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #ffc900; }
+.cover h1 { font: 700 34pt/1.08 "Space Grotesk", sans-serif; margin: 10mm 0 5mm; max-width: 150mm; letter-spacing: -.01em; }
+.cover .sub { font-size: 13pt; color: #c9c6bf; margin: 0; max-width: 140mm; }
+.cover .meta { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 12mm; font-size: 9pt; color: #e8e5de; }
+.cover .meta span { display: block; font: 600 7pt "Space Grotesk", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #8f8b83; margin-bottom: 1mm; }
+
+/* contents */
+.toc { page-break-after: always; }
+.toc ol { padding-left: 0; list-style: none; counter-reset: t; columns: 1; }
+.toc li { padding: 2.2mm 0; border-bottom: 1px solid #ececec; font-size: 10.5pt; }
+
+/* headings */
+h2 { font: 700 18pt/1.15 "Space Grotesk", sans-serif; margin: 11mm 0 5mm; page-break-after: avoid; letter-spacing: -.005em; }
+h2.newpage { page-break-before: always; margin-top: 0; }
+h2.nonum { page-break-before: auto; }
+main > h2:first-child { page-break-before: auto; margin-top: 0; }
+h3 { font: 600 11.5pt/1.25 "Space Grotesk", sans-serif; margin: 6mm 0 2mm; color: #08090b; page-break-after: avoid; }
+p { margin: 0 0 2.6mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1.2mm; }
+strong { font-weight: 600; }
+blockquote { margin: 4mm 0; padding: 4mm 5mm; background: #fdf6e3; border-radius: 3px; font-size: 10pt; page-break-inside: avoid; }
+blockquote p { margin: 0; }
+code { font: 8.5pt "SFMono-Regular", Menlo, monospace; background: #f3f3f3; padding: 0 1mm; border-radius: 2px; }
+a { color: #92400e; text-decoration: none; }
+em { color: #555; }
+
+/* evidence tags */
+.tag { display: inline-block; font: 600 6.6pt/1 Inter, sans-serif; color: #6b5d48; background: #f1ece2; border-radius: 2px; padding: .8mm .9mm .6mm; vertical-align: .5pt; letter-spacing: .02em; }
+
+/* tables */
+.tw { margin: 2mm 0 4mm; }
+table { width: 100%; border-collapse: collapse; font-size: 7.9pt; line-height: 1.38; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th { text-align: left; font-weight: 600; color: #08090b; border-bottom: 1.2px solid #08090b; padding: 1.6mm 1.6mm 1.4mm; vertical-align: bottom; }
+td { border-bottom: 1px solid #e7e7e7; padding: 1.5mm 1.6mm; vertical-align: top; }
+td:first-child, th:first-child { padding-left: 0; }
+
+/* figures */
+figure.chart { margin: 3mm 0 5mm; page-break-inside: avoid; }
+figure.chart svg { width: 100%; height: auto; max-height: 92mm; display: block; }
+figcaption { font-size: 7.8pt; color: #666; margin-top: 1.5mm; }
+figcaption b { color: #191919; }
+
+/* on screen (the web version), show the report as a centred column of pages */
+@media screen {
+  html { background: #e9e8e4; }
+  body { max-width: 210mm; margin: 0 auto; background: #fff; box-shadow: 0 0 24px rgba(0,0,0,.08); }
+  .cover { height: auto; min-height: 260mm; }
+  .toc, main { padding: 16mm 17mm; }
+  .toc { padding-bottom: 0; }
+  h2.newpage { margin-top: 14mm; }
+}
