@@ -244,8 +244,8 @@ def build():
     ws = wb.active
     ws.title = "README"
     lines = [
-        ("Microsoft: AI and Business Transformation Strategy — Evidence base (Milestones 1–2)", BOLD),
-        (f"Evidence cut-off and access date: {ACCESSED}. Outside-in research only; no internal Microsoft data.", BODY),
+        ("Microsoft: AI and Business Transformation Strategy — Evidence workbook", BOLD),
+        ("Outside-in research from public sources only; no internal Microsoft data.", BODY),
         ("", BODY),
         ("Evidence labels", BOLD),
         ("F = published company fact · X = independent research or reporting · A = my analysis · R = my recommendation · S = assumption or illustrative scenario", BODY),

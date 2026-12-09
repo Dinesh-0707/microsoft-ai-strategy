@@ -81,7 +81,7 @@ let s = pres.addSlide({ masterName: "TITLE_DARK", sectionTitle: "Opening" });
 s.addText("STRATEGY REPORT  ·  EXECUTIVE SUMMARY DECK", { x: M, y: 1.35, w: 9, h: 0.3, fontSize: 13, bold: true, color: C.accent3, charSpacing: 3, margin: 0, isTextBox: true });
 s.addText("Microsoft: AI and Business Transformation Strategy", { placeholder: "title" });
 s.addText("Building sustainable competitive advantage in the AI era", { placeholder: "body" });
-s.addText("Dinesh Navaneethan  ·  9 December 2026  ·  Independent outside-in analysis of public information. Not commissioned by or affiliated with Microsoft.",
+s.addText("Dinesh Navaneethan",
   { x: M, y: 6.55, w: 12, h: 0.35, fontSize: 13, color: "8F8B83", margin: 0, isTextBox: true });
 s.addNotes("Outside-in analysis using public filings, regulator documents and independent evaluations to 9 December 2026. Every figure traces to the evidence workbook. Labels: F company fact, X independent, A analysis, R recommendation, S scenario.");
 

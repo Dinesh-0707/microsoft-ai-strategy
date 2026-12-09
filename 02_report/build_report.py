@@ -165,8 +165,7 @@ page = f"""<!DOCTYPE html>
   <div class="kicker">Strategy report · Outside-in analysis</div>
   <h1>Microsoft: AI and Business Transformation Strategy</h1>
   <p class="sub">Building sustainable competitive advantage in the AI era</p>
-  <div class="meta"><div><span>Prepared by</span>Dinesh Navaneethan</div><div><span>Date</span>{DATE}</div>
-  <div><span>Evidence cut-off</span>{DATE}</div><div><span>Status</span>Independent portfolio analysis. Not commissioned by or affiliated with Microsoft.</div></div>
+  <div class="meta"><div><span>Prepared by</span>Dinesh Navaneethan</div></div>
 </section>
 <section class="toc"><h2 class="nonum">Contents</h2><ol>{toc_html}</ol></section>
 <main>{html_body}</main>
