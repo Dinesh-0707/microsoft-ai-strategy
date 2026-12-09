@@ -156,9 +156,7 @@ toc = [h for h in re.findall(r"<h2[^>]*>(.*?)</h2>", html_body)]
 toc_html = "".join(f"<li>{re.sub('<.*?>', '', t)}</li>" for t in toc)
 
 CSS = (HERE / "report.css").read_text()
-FONTS = "".join(  # embedded so the HTML and PDF are self-contained (SIL Open Font Licence)
-    f'@font-face{{font-family:"{fam}";src:url(data:font/ttf;base64,{base64.b64encode((HERE / "fonts" / f).read_bytes()).decode()}) format("truetype");font-weight:300 800;}}'
-    for fam, f in (("Inter", "Inter.ttf"), ("Space Grotesk", "SpaceGrotesk.ttf")))
+FONTS = ""  # Arial is a system font, so nothing is embedded
 page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Microsoft: AI and Business Transformation Strategy</title>

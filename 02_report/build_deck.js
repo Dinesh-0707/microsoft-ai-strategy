@@ -44,18 +44,18 @@ pres.defineSlideMaster({
   background: { color: HEX.lt1 },
   margin: [0.5, 0.6, 0.6, 0.6],
   objects: [
-    { placeholder: { options: { name: "title", type: "title", x: M, y: 0.62, w: W - 2 * M, h: 1.0, fontSize: 26, bold: true, color: HEX.dk2, valign: "top", align: "left", margin: 0 }, text: "" } },
-    { text: { text: "Microsoft: AI and Business Transformation Strategy  ·  Outside-in analysis, December 2026", options: { x: M, y: 7.08, w: 8, h: 0.25, fontSize: 9, color: "8A8A8A", margin: 0 } } },
+    { placeholder: { options: { name: "title", type: "title", x: M, y: 0.62, w: W - 2 * M, h: 1.0, fontSize: 28, bold: true, color: HEX.dk2, valign: "top", align: "left", margin: 0 }, text: "" } },
+    { text: { text: "Microsoft: AI and Business Transformation Strategy  ·  Outside-in analysis, December 2026", options: { x: M, y: 7.08, w: 8, h: 0.25, fontSize: 10.5, color: "8A8A8A", margin: 0 } } },
   ],
-  slideNumber: { x: W - M - 0.5, y: 7.08, w: 0.5, h: 0.25, fontSize: 9, color: "8A8A8A", align: "right" },
+  slideNumber: { x: W - M - 0.5, y: 7.08, w: 0.5, h: 0.25, fontSize: 10.5, color: "8A8A8A", align: "right" },
 });
 
 // ---------------------------------------------------------------- helpers
 function content(section, kicker, title, source, notes) {
   const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: section });
-  s.addText(kicker.toUpperCase(), { x: M, y: 0.3, w: 8, h: 0.25, fontSize: 10, bold: true, color: C.accent1, charSpacing: 2, margin: 0, isTextBox: true, objectName: "Kicker" });
+  s.addText(kicker.toUpperCase(), { x: M, y: 0.3, w: 8, h: 0.25, fontSize: 11, bold: true, color: C.accent1, charSpacing: 2, margin: 0, isTextBox: true, objectName: "Kicker" });
   s.addText(title, { placeholder: "title" });
-  if (source) s.addText(`Source: ${source}`, { x: M, y: 6.72, w: W - 2 * M, h: 0.3, fontSize: 9, color: "8A8A8A", margin: 0, isTextBox: true, objectName: "Source" });
+  if (source) s.addText(`Source: ${source}`, { x: M, y: 6.62, w: W - 2 * M, h: 0.4, valign: "bottom", fontSize: 10, color: "8A8A8A", margin: 0, isTextBox: true, objectName: "Source" });
   if (notes) s.addNotes(notes);
   return s;
 }
@@ -64,25 +64,25 @@ function card(s, x, y, w, h, fill = C.background2) {
 }
 function stat(s, x, y, w, big, label, color = C.accent1) {
   s.addText(big, { x, y, w, h: 0.75, fontSize: 36, bold: true, color, margin: 0, isTextBox: true, objectName: "Stat" });
-  s.addText(label, { x, y: y + 0.78, w, h: 0.7, fontSize: 13, color: C.text1, margin: 0, valign: "top", isTextBox: true, objectName: "Stat label" });
+  s.addText(label, { x, y: y + 0.78, w, h: 0.7, fontSize: 14, color: C.text1, margin: 0, valign: "top", isTextBox: true, objectName: "Stat label" });
 }
 function tag(s, x, y, text) { // evidence label pill, e.g. [S]
-  s.addText(text, { x, y, w: 0.42, h: 0.26, fontSize: 9, bold: true, color: "6B5D48", fill: { color: "F1ECE2" }, align: "center", margin: 0, isTextBox: true, objectName: "Evidence tag" });
+  s.addText(text, { x, y, w: 0.42, h: 0.26, fontSize: 10.5, bold: true, color: "6B5D48", fill: { color: "F1ECE2" }, align: "center", margin: 0, isTextBox: true, objectName: "Evidence tag" });
 }
 const barOpts = (extra) => Object.assign({
-  barDir: "bar", catAxisLabelColor: "444444", catAxisLabelFontSize: 12, catAxisLabelFontFace: "+mn-lt", valAxisHidden: true,
+  barDir: "bar", catAxisLabelColor: "444444", catAxisLabelFontSize: 13, catAxisLabelFontFace: "+mn-lt", valAxisHidden: true,
   valGridLine: { style: "none" }, catGridLine: { style: "none" }, catAxisLineShow: false, showValue: true, dataLabelPosition: "outEnd",
-  dataLabelColor: HEX.dk1, dataLabelFontSize: 12, dataLabelFontFace: "+mn-lt", dataLabelFontBold: true, showLegend: false, barGapWidthPct: 45,
+  dataLabelColor: HEX.dk1, dataLabelFontSize: 13, dataLabelFontFace: "+mn-lt", dataLabelFontBold: true, showLegend: false, barGapWidthPct: 45,
 }, extra);
 
 // ---------------------------------------------------------------- 1. title
 pres.addSection({ title: "Opening" });
 let s = pres.addSlide({ masterName: "TITLE_DARK", sectionTitle: "Opening" });
-s.addText("STRATEGY REPORT  ·  EXECUTIVE SUMMARY DECK", { x: M, y: 1.35, w: 9, h: 0.3, fontSize: 12, bold: true, color: C.accent3, charSpacing: 3, margin: 0, isTextBox: true });
+s.addText("STRATEGY REPORT  ·  EXECUTIVE SUMMARY DECK", { x: M, y: 1.35, w: 9, h: 0.3, fontSize: 13, bold: true, color: C.accent3, charSpacing: 3, margin: 0, isTextBox: true });
 s.addText("Microsoft: AI and Business Transformation Strategy", { placeholder: "title" });
 s.addText("Building sustainable competitive advantage in the AI era", { placeholder: "body" });
 s.addText("Dinesh Navaneethan  ·  9 December 2026  ·  Independent outside-in analysis of public information. Not commissioned by or affiliated with Microsoft.",
-  { x: M, y: 6.55, w: 12, h: 0.35, fontSize: 12, color: "8F8B83", margin: 0, isTextBox: true });
+  { x: M, y: 6.55, w: 12, h: 0.35, fontSize: 13, color: "8F8B83", margin: 0, isTextBox: true });
 s.addNotes("Outside-in analysis using public filings, regulator documents and independent evaluations to 9 December 2026. Every figure traces to the evidence workbook. Labels: F company fact, X independent, A analysis, R recommendation, S scenario.");
 
 // ---------------------------------------------------------------- 2. executive summary
@@ -152,7 +152,7 @@ s = content("Diagnosis", "Monetisation", `Microsoft's rare asset, the enterprise
 card(s, M, 1.85, 4.0, 4.55);
 s.addText(pct(D.attach), { x: M + 0.3, y: 2.15, w: 3.5, h: 1.2, fontSize: 64, bold: true, color: C.accent1, margin: 0, isTextBox: true });
 s.addText(`of ${D.seats}m+ paid Microsoft 365 seats carry a paid Copilot licence (${D.copilot}m+)`, { x: M + 0.3, y: 3.4, w: 3.45, h: 1.0, fontSize: 15, color: C.text1, margin: 0, valign: "top", isTextBox: true });
-s.addText("Seat count no longer disclosed from Q1 FY27", { x: M + 0.3, y: 5.4, w: 3.45, h: 0.7, fontSize: 13, italic: true, color: "6B6B6B", margin: 0, valign: "top", isTextBox: true });
+s.addText("Seat count no longer disclosed from Q1 FY27", { x: M + 0.3, y: 5.4, w: 3.45, h: 0.7, fontSize: 14, italic: true, color: "6B6B6B", margin: 0, valign: "top", isTextBox: true });
 s.addChart(pres.charts.BAR, [{ name: "Revenue", labels: D.scenario.map(r => r.label), values: D.scenario.map(r => r.rev) }],
   barOpts({ x: 5.0, y: 1.75, w: 7.7, h: 4.0, chartColors: [HEX.accent2, HEX.accent1, HEX.accent1], dataLabelFormatCode: '"~$"0.0"bn"', valAxisMaxVal: 50, catAxisOrientation: "maxMin",
     showTitle: true, title: `Illustrative annual Copilot revenue at $${D.price} list price, US$bn`, titleFontSize: 13, titleColor: "444444", titleFontFace: "+mn-lt" }));
@@ -162,7 +162,7 @@ s.addText("The prize is depth, not reach: every point of attach is worth about $
 
 // ---------------------------------------------------------------- 6. value proof
 s = content("Diagnosis", "Customer value", "Customers can't yet prove value: the more rigorous the study, the smaller the measured saving",
-  "UK government evaluations: GDS 2025, DWP 2026, HMRC 2026, DBT 2025 (F105–F110) [X]; share of a 37-hour week (D28–D30). Break-even is illustrative [S]: $30 licence, $50/hour, 46 weeks.",
+  "UK government evaluations GDS, DWP, HMRC, DBT (F105–F110) [X]; % of a 37-hour week (D28–D30). Break-even [S]: $30 licence, $50/hour, 46 weeks.",
   "None of the four evaluations assessed value for money. DBT, with a control group, found no evidence that time savings became productivity.");
 const rg = D.rigour.filter(r => r.share !== null);
 s.addChart(pres.charts.BAR, [{ name: "Time saved", labels: rg.map(r => `${r.label}: ${r.design}`), values: rg.map(r => r.share) }],
@@ -194,7 +194,7 @@ events.forEach(([d, t, hot], i) => {
   const x = tx0 + i * step;
   s.addShape(pres.shapes.OVAL, { x: x - 0.13, y: ty - 0.13, w: 0.26, h: 0.26, fill: { color: hot ? HEX.accent1 : HEX.accent2 }, line: { color: "FFFFFF", width: 2 } });
   s.addText(d, { x: x - 1.0, y: ty - 0.85, w: 2.0, h: 0.4, fontSize: 15, bold: true, color: hot ? C.accent1 : C.text2, align: "center", margin: 0, isTextBox: true });
-  s.addText(t, { x: x - 1.0, y: ty + 0.3, w: 2.0, h: 1.0, fontSize: 13, color: C.text1, align: "center", valign: "top", margin: 0, isTextBox: true });
+  s.addText(t, { x: x - 1.0, y: ty + 0.3, w: 2.0, h: 1.0, fontSize: 14, color: C.text1, align: "center", valign: "top", margin: 0, isTextBox: true });
 });
 card(s, M, 4.95, W - 2 * M, 1.5);
 s.addText([
@@ -231,11 +231,11 @@ s.addText([
 // ---------------------------------------------------------------- 9. options
 pres.addSection({ title: "Options and recommendation" });
 s = content("Options and recommendation", "Strategic options", "Of five options, an open, measured work platform ranks first under every weighting tested",
-  "Consultant scoring [A], 1–5 per criterion; base-case weights shown. Robustness: five weight sets and 10,000 random weightings. Workbook sheets Options_Matrix and Options_Sensitivity.",
+  "Consultant scoring [A], 1–5 per criterion, base-case weights. Workbook sheets Options_Matrix and Options_Sensitivity.",
   "Criteria K1–K3 come straight from the evidence: closing the value-measurement gap, improving unit economics, earning without bundling. If every O2 score were one point lower, O3 (the same idea applied by industry) would win.");
 const shortCrit = ["Value proof", "Unit econ.", "Reg. resilience", "VRIO fit", "Value potential", "Feasibility", "Downside"];
 const oh = [{ text: "Option", options: { bold: true, color: "FFFFFF", fill: { color: HEX.dk2 } } },
-  ...D.criteria.map((k, i) => ({ text: `${shortCrit[i]}\n${pct(k.w, 0)}`, options: { bold: true, color: "FFFFFF", fill: { color: HEX.dk2 }, align: "center", fontSize: 11 } })),
+  ...D.criteria.map((k, i) => ({ text: `${shortCrit[i]}\n${pct(k.w, 0)}`, options: { bold: true, color: "FFFFFF", fill: { color: HEX.dk2 }, align: "center", fontSize: 12 } })),
   { text: "Score", options: { bold: true, color: "FFFFFF", fill: { color: HEX.dk2 }, align: "center" } },
   { text: "First in", options: { bold: true, color: "FFFFFF", fill: { color: HEX.dk2 }, align: "center" } }];
 const orows = [...D.options].sort((a, b) => b.total - a.total).map(o => {
@@ -246,9 +246,9 @@ const orows = [...D.options].sort((a, b) => b.total - a.total).map(o => {
     { text: o.total.toFixed(2), options: Object.assign({ align: "center", bold: true, color: win ? HEX.accent1 : HEX.dk1 }, f) },
     { text: pct(o.mc, 0), options: Object.assign({ align: "center", bold: win }, f) }];
 });
-s.addTable([oh, ...orows], { x: M, y: 1.85, w: W - 2 * M, colW: [3.75, 0.95, 0.95, 1.05, 0.95, 1.0, 1.0, 0.95, 0.85, 0.68], rowH: [0.72, 0.6, 0.6, 0.6, 0.6, 0.6],
-  fontSize: 13, fontFace: "Arial", color: HEX.dk1, border: { type: "solid", color: "E7E7E7", pt: 1 }, valign: "middle" });
-s.addText("“First in” = share of 10,000 random weight sets in which the option ranks first.", { x: M, y: 5.75, w: 8, h: 0.3, fontSize: 11, italic: true, color: "6B6B6B", margin: 0, isTextBox: true });
+s.addTable([oh, ...orows], { x: M, y: 1.85, w: W - 2 * M, colW: [3.35, 0.95, 0.95, 1.05, 0.95, 1.0, 1.2, 1.15, 0.85, 0.68], rowH: [0.72, 0.6, 0.6, 0.6, 0.6, 0.6],
+  fontSize: 14, fontFace: "Arial", color: HEX.dk1, border: { type: "solid", color: "E7E7E7", pt: 1 }, valign: "middle" });
+s.addText("“First in” = share of 10,000 random weight sets in which the option ranks first.", { x: M, y: 5.75, w: 8, h: 0.3, fontSize: 12, italic: true, color: "6B6B6B", margin: 0, isTextBox: true });
 s.addText(`Robust: first in all five weight sets tested and ${pct(D.options.find(o => o.id === "O2").mc)} of random weightings.`,
   { x: M, y: 6.1, w: W - 2 * M, h: 0.45, fontSize: 15, bold: true, color: C.accent1, margin: 0, isTextBox: true });
 
@@ -257,9 +257,9 @@ s = content("Options and recommendation", "Recommendation", "Lead with the open 
   "Recommendation [R], report Section 8.1. Nothing here implies Microsoft has adopted these recommendations.",
   "Why: it tackles the binding constraint (turning usage into measured, paid value regulators accept), plays to the one sustained VRIO asset, gets ahead of CMA/DMA remedies, and protects margins through routing.");
 card(s, 4.17, 1.85, 5.0, 1.75, HEX.dk2);
-s.addText([{ text: "LEAD  ·  O2", options: { fontSize: 12, bold: true, color: C.accent3, charSpacing: 2, breakLine: true } },
+s.addText([{ text: "LEAD  ·  O2", options: { fontSize: 13, bold: true, color: C.accent3, charSpacing: 2, breakLine: true } },
   { text: "Open, measured work platform", options: { fontSize: 22, bold: true, color: "FFFFFF", breakLine: true } },
-  { text: "Any model or agent on the governed work graph; value measured in-product", options: { fontSize: 13, color: "D6D3CC" } }],
+  { text: "Any model or agent on the governed work graph; value measured in-product", options: { fontSize: 14, color: "D6D3CC" } }],
   { x: 4.45, y: 1.98, w: 4.5, h: 1.5, valign: "middle", margin: 0, isTextBox: true });
 const roles = [
   ["DELIVER FIRST  ·  O3", "Vertical outcome suites", "Healthcare, public sector, finance: domains where value is measurable"],
@@ -270,9 +270,9 @@ const roles = [
 roles.forEach(([k, h, t], i) => {
   const x = M + i * 3.07, y = 4.0, w = 2.87;
   card(s, x, y, w, 2.45, i === 3 ? "F3F3F3" : C.background2);
-  s.addText(k, { x: x + 0.22, y: y + 0.2, w: w - 0.4, h: 0.3, fontSize: 11, bold: true, color: i === 3 ? "8A8A8A" : C.accent1, charSpacing: 1, margin: 0, isTextBox: true });
+  s.addText(k, { x: x + 0.22, y: y + 0.2, w: w - 0.4, h: 0.3, fontSize: 12, bold: true, color: i === 3 ? "8A8A8A" : C.accent1, charSpacing: 1, margin: 0, isTextBox: true });
   s.addText(h, { x: x + 0.22, y: y + 0.55, w: w - 0.4, h: 0.5, fontSize: 16, bold: true, color: C.text2, margin: 0, isTextBox: true });
-  s.addText(t, { x: x + 0.22, y: y + 1.12, w: w - 0.4, h: 1.2, fontSize: 13, color: C.text1, valign: "top", margin: 0, isTextBox: true });
+  s.addText(t, { x: x + 0.22, y: y + 1.12, w: w - 0.4, h: 1.2, fontSize: 14, color: C.text1, valign: "top", margin: 0, isTextBox: true });
 });
 s.addShape(pres.shapes.LINE, { x: 6.67, y: 3.6, w: 0, h: 0.4, line: { color: HEX.accent2, width: 1.5 } });
 
@@ -281,21 +281,21 @@ pres.addSection({ title: "Implementation" });
 s = content("Implementation", "Roadmap", "Four moves in the first 12 months, then outcome pricing, vertical suites and an open agent platform",
   "Recommended roadmap [R], half-years H1 2027–H2 2031. Workbook sheet Roadmap; every challenge C1–C7 is addressed by at least one initiative.",
   "Short term: Value Assurance, open interoperability, secure-by-default agents, restored disclosure. Medium: outcome pricing pilots, vertical suites, routing, capacity discipline. Long: neutral governed agent platform, post-2030 model access, climate-aligned capacity.");
-const gx = 4.5, gw = W - M - gx, gy = 2.05, rh = 0.355, np = D.periods.length, pw = gw / np;
+const gx = 5.0, gw = W - M - gx, gy = 2.4, rh = 0.33, np = D.periods.length, pw = gw / np;
 const hzCol = { "Short term": HEX.accent4, "Medium term": HEX.accent1, "Long term": HEX.accent5 };
 D.periods.forEach((p, i) => {
-  s.addText(p.replace(" ", "\n"), { x: gx + i * pw, y: 1.45, w: pw, h: 0.5, fontSize: 10, color: "6B6B6B", align: "center", margin: 0, isTextBox: true });
+  s.addText(p.replace(" ", "\n"), { x: gx + i * pw, y: 1.85, w: pw, h: 0.5, fontSize: 10, color: "6B6B6B", align: "center", margin: 0, isTextBox: true });
   if (i % 2 === 0) s.addShape(pres.shapes.RECTANGLE, { x: gx + i * pw, y: gy - 0.05, w: pw * 2, h: rh * D.roadmap.length + 0.1, fill: { color: "FAFAF9" }, line: { type: "none" } });
 });
 D.roadmap.forEach((r, i) => {
   const y = gy + i * rh;
-  s.addText(`${r.id}  ${r.name}`, { x: M, y, w: gx - M - 0.15, h: rh, fontSize: 12, color: C.text1, valign: "middle", margin: 0, isTextBox: true, bold: r.hz === "Short term" });
+  s.addText(`${r.id}  ${r.name}`, { x: M, y, w: gx - M - 0.15, h: rh, fontSize: 13, color: C.text1, valign: "middle", margin: 0, isTextBox: true, bold: r.hz === "Short term" });
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: gx + r.s * pw + 0.04, y: y + 0.07, w: (r.e - r.s + 1) * pw - 0.08, h: rh - 0.14, fill: { color: hzCol[r.hz] }, line: { type: "none" }, rectRadius: 0.05 });
 });
 Object.entries({ "Short term (0–12 months)": hzCol["Short term"], "Medium term (1–3 years)": hzCol["Medium term"], "Long term (3–5 years)": hzCol["Long term"] }).forEach(([t, c], i) => {
-  const x = gx + i * 2.8;
+  const x = gx + i * 2.65;
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 6.18, w: 0.3, h: 0.2, fill: { color: c }, line: { type: "none" }, rectRadius: 0.04 });
-  s.addText(t, { x: x + 0.4, y: 6.12, w: 2.4, h: 0.32, fontSize: 11, color: C.text1, margin: 0, isTextBox: true });
+  s.addText(t, { x: x + 0.4, y: 6.12, w: 2.4, h: 0.32, fontSize: 12, color: C.text1, margin: 0, isTextBox: true });
 });
 
 // ---------------------------------------------------------------- 12. KPIs and risks
@@ -305,15 +305,15 @@ s = content("Implementation", "KPIs and risks", "Track value, margin and trust; 
 const pick = ["KP1", "KP2", "KP3", "KP6", "KP9", "KP11"];
 const kh = ["KPI", "Baseline", "Illustrative target [S]"].map(t => ({ text: t, options: { bold: true, color: "FFFFFF", fill: { color: HEX.dk2 } } }));
 const kr = pick.map(id => D.kpis.find(k => k.id === id)).map(k => [{ text: k.name, options: { bold: true } }, { text: k.base }, { text: (t => t.charAt(0).toUpperCase() + t.slice(1))(k.target.replace(/^Illustrative: /, "").replace(/ \[S\]$/, "")) }]);
-s.addTable([kh, ...kr], { x: M, y: 1.85, w: 7.75, colW: [2.55, 2.45, 2.75], fontSize: 12, fontFace: "Arial", color: HEX.dk1, border: { type: "solid", color: "E7E7E7", pt: 1 }, valign: "middle", rowH: 0.6 });
+s.addTable([kh, ...kr], { x: M, y: 1.85, w: 7.75, colW: [2.55, 2.45, 2.75], fontSize: 13, fontFace: "Arial", color: HEX.dk1, border: { type: "solid", color: "E7E7E7", pt: 1 }, valign: "middle", rowH: 0.6 });
 card(s, 8.65, 1.85, 4.08, 4.55);
 s.addText("Top risks (L × I)", { x: 8.9, y: 2.02, w: 3.6, h: 0.4, fontSize: 15, bold: true, color: C.text2, margin: 0, isTextBox: true });
 const top = D.risks.slice(0, 4);
 s.addText(top.flatMap((r, i) => [
   { text: `${r.L * r.I}  `, options: { bold: true, color: C.accent1 } },
   { text: r.name, options: { bold: true, breakLine: true } },
-  { text: r.mit, options: { fontSize: 12, color: "555555", breakLine: i < top.length - 1, paraSpaceAfter: 9 } },
-]), { x: 8.9, y: 2.5, w: 3.6, h: 3.8, fontSize: 13, color: C.text1, valign: "top", margin: 0, isTextBox: true });
+  { text: r.mit, options: { fontSize: 13, color: "555555", breakLine: i < top.length - 1, paraSpaceAfter: 9 } },
+]), { x: 8.9, y: 2.5, w: 3.6, h: 3.8, fontSize: 14, color: C.text1, valign: "top", margin: 0, isTextBox: true });
 
 // ---------------------------------------------------------------- write
 (async () => {

@@ -43,4 +43,4 @@ python 02_report/check_report_numbers.py
 ## Limitations
 Outside-in view with no confidential data; public-sector evaluations of 2024–25 Copilot versions; some figures verified from secondary summaries (flagged in the workbook); scores and weights are judgements, with sensitivity tests showing which conclusions depend on them.
 
-Fonts: Inter and Space Grotesk, SIL Open Font Licence (`02_report/fonts/`).
+Fonts: Arial throughout (report, charts and deck).
