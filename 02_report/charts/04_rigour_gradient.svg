@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="385.56pt" height="176.876116pt" viewBox="0 0 385.56 176.876116" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="503.999998pt" height="226.488701pt" viewBox="0 0 503.999998 226.488701" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-09T20:52:39.567154</dc:date>
+    <dc:date>2026-12-10T16:30:02.810524</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,116 +21,116 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 176.876116 
-L 385.56 176.876116 
-L 385.56 0 
+   <path d="M 0 226.488701 
+L 503.999998 226.488701 
+L 503.999998 0 
 L 0 0 
-L 0 176.876116 
+L 0 226.488701 
 z
 " style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 8.64 141.879953 
-L 376.92 141.879953 
-L 376.92 8.823953 
-L 8.64 8.823953 
-L 8.64 141.879953 
+    <path d="M 8.64 186.050595 
+L 495.359998 186.050595 
+L 495.359998 8.642595 
+L 8.64 8.642595 
+L 8.64 186.050595 
 z
 " style="fill: none"/>
    </g>
    <g id="patch_3">
-    <path d="M 35.731862 141.879953 
-L 83.142621 141.879953 
-L 83.142621 37.992386 
-L 35.731862 37.992386 
+    <path d="M 44.44469 186.050595 
+L 107.102896 186.050595 
+L 107.102896 47.533839 
+L 44.44469 47.533839 
 z
-" clip-path="url(#pcaaa02da77)" style="fill: #a8a29e"/>
+" clip-path="url(#p7cb9db96ec)" style="fill: #a8a29e"/>
    </g>
    <g id="patch_4">
-    <path d="M 120.393931 141.879953 
-L 167.80469 141.879953 
-L 167.80469 65.962116 
-L 120.393931 65.962116 
+    <path d="M 156.334344 186.050595 
+L 218.992551 186.050595 
+L 218.992551 84.826812 
+L 156.334344 84.826812 
 z
-" clip-path="url(#pcaaa02da77)" style="fill: #a8a29e"/>
+" clip-path="url(#p7cb9db96ec)" style="fill: #a8a29e"/>
    </g>
    <g id="patch_5">
-    <path d="M 205.056 141.879953 
-L 252.466759 141.879953 
-L 252.466759 93.931845 
-L 205.056 93.931845 
+    <path d="M 268.223999 186.050595 
+L 330.882206 186.050595 
+L 330.882206 122.119785 
+L 268.223999 122.119785 
 z
-" clip-path="url(#pcaaa02da77)" style="fill: #b45309"/>
+" clip-path="url(#p7cb9db96ec)" style="fill: #b45309"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1"/>
      <g id="text_1">
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(48.060327 153.811228)">GDS</text>
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(36.383179 165.239206)">no control</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(61.68809 199.989316)">GDS</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(47.230668 214.138242)">no control</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2"/>
      <g id="text_2">
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(131.850404 153.811228)">DWP</text>
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(102.079623 165.239206)">comparison group</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(172.498135 199.989316)">DWP</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(135.639073 214.138242)">comparison group</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3"/>
      <g id="text_3">
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(213.01384 153.811228)">HMRC</text>
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(201.33177 165.239206)">randomised</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(280.056149 199.989316)">HMRC</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(265.592634 214.138242)">randomised</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_4"/>
      <g id="text_4">
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(302.923448 153.811228)">DBT</text>
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(282.782315 165.239206)">control group</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(398.442757 199.989316)">DBT</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(373.506116 214.138242)">control group</text>
      </g>
     </g>
    </g>
    <g id="matplotlib.axis_2"/>
    <g id="patch_6">
-    <path d="M 8.64 141.879953 
-L 376.92 141.879953 
+    <path d="M 8.64 186.050595 
+L 495.359998 186.050595 
 " style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="59.437241" y="33.016324" transform="rotate(-0 59.437241 33.016324)">5.9%</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="75.773793" y="41.249839" transform="rotate(-0 75.773793 41.249839)">5.9%</text>
    </g>
    <g id="text_6">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="144.09931" y="60.986054" transform="rotate(-0 144.09931 60.986054)">4.3%</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="187.663448" y="78.542812" transform="rotate(-0 187.663448 78.542812)">4.3%</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="228.761379" y="88.955784" transform="rotate(-0 228.761379 88.955784)">2.7%</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="299.553102" y="115.835785" transform="rotate(-0 299.553102 115.835785)">2.7%</text>
    </g>
    <g id="text_8">
-    <text style="font-style: italic; font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #b45309" transform="translate(285.629698 99.365958)">No evidence</text>
-    <text style="font-style: italic; font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #b45309" transform="translate(279.519542 110.22045)">that time saved</text>
-    <text style="font-style: italic; font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #b45309" transform="translate(295.63673 121.074942)">became</text>
-    <text style="font-style: italic; font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #b45309" transform="translate(288.13673 131.929434)">productivity</text>
+    <text style="font-style: italic; font-size: 13px; font-family: 'Arial'; fill: #b45309" transform="translate(375.310882 130.545857)">No evidence</text>
+    <text style="font-style: italic; font-size: 13px; font-family: 'Arial'; fill: #b45309" transform="translate(367.367679 144.656697)">that time saved</text>
+    <text style="font-style: italic; font-size: 13px; font-family: 'Arial'; fill: #b45309" transform="translate(388.320023 158.767537)">became</text>
+    <text style="font-style: italic; font-size: 13px; font-family: 'Arial'; fill: #b45309" transform="translate(378.570023 172.878376)">productivity</text>
    </g>
    <g id="patch_7">
-    <path d="M 23.336948 21.242513 
-Q 186.428876 21.242513 348.626377 21.242513 
+    <path d="M 27.424319 25.200675 
+Q 243.609548 25.200675 458.90035 25.200675 
 " style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
-    <path d="M 344.426377 19.142513 
-L 348.626377 21.242513 
-L 344.426377 23.342513 
+    <path d="M 453.70035 22.600675 
+L 458.90035 25.200675 
+L 453.70035 27.800675 
 " style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_9">
-    <text style="font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: start; fill: #666666" x="21.33931" y="15.920273" transform="rotate(-0 21.33931 15.920273)">More rigorous evaluation design →  smaller measured saving</text>
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="25.423448" y="18.104355" transform="rotate(-0 25.423448 18.104355)">More rigorous evaluation design →  smaller measured saving</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pcaaa02da77">
-   <rect x="8.64" y="8.823953" width="368.28" height="133.056"/>
+  <clipPath id="p7cb9db96ec">
+   <rect x="8.64" y="8.642595" width="486.719998" height="177.408"/>
   </clipPath>
  </defs>
 </svg>

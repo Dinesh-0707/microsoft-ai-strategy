@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="500.865234pt" height="118.327357pt" viewBox="0 0 500.865234 118.327357" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504.677858pt" height="155.88pt" viewBox="0 0 504.677858 155.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-09T20:52:39.502942</dc:date>
+    <dc:date>2026-12-10T16:30:02.235942</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,101 +21,101 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 118.327357 
-L 500.865234 118.327357 
-L 500.865234 0 
-L 0 0 
-L 0 118.327357 
+   <path d="M -0 155.88 
+L 504.677858 155.88 
+L 504.677858 0 
+L -0 0 
+L -0 155.88 
 z
 " style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 123.945234 108.432 
-L 492.225234 108.432 
-L 492.225234 8.64 
-L 123.945234 8.64 
-L 123.945234 108.432 
+    <path d="M 148.541719 147.24 
+L 490.456418 147.24 
+L 490.456418 8.64 
+L 148.541719 8.64 
+L 148.541719 147.24 
 z
 " style="fill: none"/>
    </g>
    <g id="patch_3">
-    <path d="M 123.945234 27.446562 
-L 185.162118 27.446562 
-L 185.162118 13.176 
-L 123.945234 13.176 
+    <path d="M 148.541719 34.760225 
+L 205.376063 34.760225 
+L 205.376063 14.94 
+L 148.541719 14.94 
 z
-" clip-path="url(#p8a94874599)" style="fill: #a8a29e"/>
+" clip-path="url(#p71a9881a78)" style="fill: #a8a29e"/>
    </g>
    <g id="patch_4">
-    <path d="M 123.945234 52.929708 
-L 233.904418 52.929708 
-L 233.904418 38.659146 
-L 123.945234 38.659146 
+    <path d="M 148.541719 70.153483 
+L 250.628884 70.153483 
+L 250.628884 50.333258 
+L 148.541719 50.333258 
 z
-" clip-path="url(#p8a94874599)" style="fill: #a8a29e"/>
+" clip-path="url(#p71a9881a78)" style="fill: #a8a29e"/>
    </g>
    <g id="patch_5">
-    <path d="M 123.945234 78.412854 
-L 285.164585 78.412854 
-L 285.164585 64.142292 
-L 123.945234 64.142292 
+    <path d="M 148.541719 105.546742 
+L 298.219316 105.546742 
+L 298.219316 85.726517 
+L 148.541719 85.726517 
 z
-" clip-path="url(#p8a94874599)" style="fill: #a8a29e"/>
+" clip-path="url(#p71a9881a78)" style="fill: #a8a29e"/>
    </g>
    <g id="patch_6">
-    <path d="M 123.945234 103.896 
-L 436.046929 103.896 
-L 436.046929 89.625438 
-L 123.945234 89.625438 
+    <path d="M 148.541719 140.94 
+L 438.299938 140.94 
+L 438.299938 121.119775 
+L 148.541719 121.119775 
 z
-" clip-path="url(#p8a94874599)" style="fill: #b45309"/>
+" clip-path="url(#p71a9881a78)" style="fill: #b45309"/>
    </g>
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_1"/>
      <g id="text_1">
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="111.945234" y="24.133424" transform="rotate(-0 111.945234 24.133424)">FY25 cash capex</text>
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="136.541719" y="29.58229" transform="rotate(-0 136.541719 29.58229)">FY25 cash capex</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_2"/>
      <g id="text_2">
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="111.945234" y="49.616571" transform="rotate(-0 111.945234 49.616571)">FY26 cash capex</text>
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="136.541719" y="64.975549" transform="rotate(-0 136.541719 64.975549)">FY26 cash capex</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_3"/>
      <g id="text_3">
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: end; fill: #666666" x="111.945234" y="75.099717" transform="rotate(-0 111.945234 75.099717)">CY26 capex guidance</text>
+      <text style="font-size: 13px; font-family: 'Arial'; text-anchor: end; fill: #666666" x="136.541719" y="100.368807" transform="rotate(-0 136.541719 100.368807)">CY26 capex guidance</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_4"/>
      <g id="text_4">
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(8.64 95.262265)">Leases not yet started</text>
-      <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; fill: #666666" transform="translate(20.317969 106.690448)">(begin FY27–FY33)</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(8.64 129.174658)">Leases not yet started</text>
+      <text style="font-size: 13px; font-family: 'Arial'; fill: #666666" transform="translate(23.098437 143.323838)">(begin FY27–FY33)</text>
      </g>
     </g>
    </g>
    <g id="text_5">
-    <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="188.955515" y="23.310446" transform="rotate(-0 188.955515 23.310446)">$64.6bn</text>
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="208.897889" y="28.563364" transform="rotate(-0 208.897889 28.563364)">$64.6bn</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="237.697814" y="48.793592" transform="rotate(-0 237.697814 48.793592)">$115.9bn</text>
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="254.15071" y="63.956623" transform="rotate(-0 254.15071 63.956623)">$115.9bn</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="288.957981" y="74.276738" transform="rotate(-0 288.957981 74.276738)">~$170bn</text>
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="301.741142" y="99.349881" transform="rotate(-0 301.741142 99.349881)">~$170bn</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 10.5px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans'; text-anchor: start; fill: #191919" x="439.840326" y="99.759884" transform="rotate(-0 439.840326 99.759884)">$329.1bn</text>
+    <text style="font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="441.821764" y="134.74314" transform="rotate(-0 441.821764 134.74314)">$329.1bn</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p8a94874599">
-   <rect x="123.945234" y="8.64" width="368.28" height="99.792"/>
+  <clipPath id="p71a9881a78">
+   <rect x="148.541719" y="8.64" width="341.914699" height="138.6"/>
   </clipPath>
  </defs>
 </svg>

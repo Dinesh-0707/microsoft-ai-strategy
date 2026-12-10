@@ -32,7 +32,7 @@ Three criteria come straight from the hypothesis tests in Milestone 3. The other
 ### 7.3 Options evaluation matrix [A]
 *Scores 1–5; full rationale for each of the 35 scores in workbook sheet `Options_Matrix`.*
 
-| Option | K1 Value proof | K2 Unit econ. | K3 Reg. resilience | K4 VRIO fit | K5 Value potential | K6 Feasibility | K7 Downside | **Weighted** | Rank |
+| Option | K1 | K2 | K3 | K4 | K5 | K6 | K7 | **Score** | Rank |
 |---|---|---|---|---|---|---|---|---|---|
 | O0 Bundle-led status quo | 1 | 2 | 1 | 4 | 3 | 5 | 2 | **2.35** | 5 |
 | O1 Infrastructure scale-first | 1 | 2 | 3 | 2 | 4 | 3 | 2 | **2.40** | 4 |

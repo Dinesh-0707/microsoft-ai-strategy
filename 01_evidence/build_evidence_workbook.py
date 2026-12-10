@@ -237,6 +237,44 @@ def table(ws, headers, rows, widths):
     ws.auto_filter.ref = ws.dimensions
 
 
+def arial_only(path):
+    """openpyxl's stock styles and theme name Calibri, Cambria and Times New Roman: make every one Arial."""
+    import re
+    import zipfile
+    with zipfile.ZipFile(path) as z:
+        parts = {n: z.read(n) for n in z.namelist()}
+    pat = re.compile(r'(?<=")(Calibri|Cambria|Times New Roman)(?=")')
+    for n in ("xl/styles.xml", "xl/theme/theme1.xml"):
+        parts[n] = pat.sub(FONT, parts[n].decode()).encode()
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for n, b in parts.items():
+            z.writestr(n, b)
+
+
+def match_deck_text(wb, size=14, title=28):
+    """Arial everywhere, at the executive deck's sizes (body 14, title 28); columns widen to suit."""
+    from copy import copy
+    normal = wb._named_styles["Normal"].font
+    normal.name, normal.scheme, normal.family = FONT, None, None
+    for ws in wb:
+        for row in ws.iter_rows():
+            for c in row:
+                f = copy(c.font)
+                f.name, f.sz, f.scheme, f.family = FONT, size, None, None
+                c.font = f
+        if ws.title == "README":
+            for row in ws.iter_rows():
+                row[0].alignment = WRAP
+            f = copy(ws["A1"].font)
+            f.sz = title
+            ws["A1"].font = f
+            ws.column_dimensions["A"].width = 130
+            continue
+        for i in range(1, ws.max_column + 1):
+            d = ws.column_dimensions[get_column_letter(i)]
+            d.width = min(120, round(d.width * 1.45))
+
+
 def build():
     wb = Workbook()
 
@@ -527,8 +565,10 @@ def build():
     ws = wb.create_sheet("Corrections")
     table(ws, ["Scoping-draft statement", "Verified position", "Action"], CORRECTIONS, [50, 80, 45])
 
+    match_deck_text(wb)
     wb.calculation.fullCalcOnLoad = True  # Excel recomputes every formula on open
     wb.save(OUT)
+    arial_only(OUT)
     return OUT
 
 

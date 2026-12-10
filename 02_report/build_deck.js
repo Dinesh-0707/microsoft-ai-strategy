@@ -319,5 +319,12 @@ s.addText(top.flatMap((r, i) => [
 (async () => {
   await pres.writeFile({ fileName: OUT });
   await applyTheme(OUT, THEME);
+  // PowerPoint's stock theme lists Times New Roman as the fallback for some scripts: make it Arial too.
+  const JSZip = require("jszip");
+  const zip = await JSZip.loadAsync(fs.readFileSync(OUT));
+  for (const n of Object.keys(zip.files).filter((f) => /^ppt\/theme\/.*\.xml$/.test(f))) {
+    zip.file(n, (await zip.file(n).async("string")).replace(/typeface="Times New Roman"/g, 'typeface="Arial"'));
+  }
+  fs.writeFileSync(OUT, await zip.generateAsync({ type: "nodebuffer", compression: "DEFLATE" }));
   console.log(OUT);
 })();
