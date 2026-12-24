@@ -1,6 +1,6 @@
-![Microsoft: AI and Business Transformation Strategy: How to turn AI investment into measured, trusted long-term value](docs/assets/banner.svg)
+![Microsoft AI Strategy Analysis: How to turn AI investment into measured, trusted long-term value](docs/assets/banner.svg)
 
-# Microsoft: AI and Business Transformation Strategy
+# Microsoft AI Strategy Analysis
 
 **How to turn AI investment into measured, trusted long-term value**
 
